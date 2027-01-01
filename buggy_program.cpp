@@ -2,7 +2,7 @@
 #include <iostream>
 using namespace std;
 
-int calculateSquare(int n {
+int calculateSquare(int n ){
     return n * n; 
 }
 
